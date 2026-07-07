@@ -1,0 +1,44 @@
+# depslib dependency file v1.0
+1783156880 source:c:\users\hadziq\documents\tugas upn\semester 2\praktikum struktur data\uas\bst.c
+	<stdio.h>
+	<stdlib.h>
+	"bst.h"
+
+1783156854 c:\users\hadziq\documents\tugas upn\semester 2\praktikum struktur data\uas\bst.h
+	"buku.h"
+
+1783159262 c:\users\hadziq\documents\tugas upn\semester 2\praktikum struktur data\uas\buku.h
+
+1783174790 source:c:\users\hadziq\documents\tugas upn\semester 2\praktikum struktur data\uas\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"buku.h"
+	"bst.h"
+	"queue.h"
+	"stack.h"
+
+1783159048 c:\users\hadziq\documents\tugas upn\semester 2\praktikum struktur data\uas\queue.h
+	"transaksi.h"
+
+1783158932 c:\users\hadziq\documents\tugas upn\semester 2\praktikum struktur data\uas\transaksi.h
+
+1783159160 c:\users\hadziq\documents\tugas upn\semester 2\praktikum struktur data\uas\stack.h
+	"transaksi.h"
+
+1783159196 source:c:\users\hadziq\documents\tugas upn\semester 2\praktikum struktur data\uas\stack.c
+	<stdio.h>
+	"stack.h"
+
+1783302927 source:c:\users\hadziq\documents\tugas upn\semester 2\praktikum struktur data\uas\linkedlist.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"buku.h"
+
+1783302927 source:c:\users\hadziq\documents\tugas upn\semester 2\praktikum struktur data\uas\queue.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"queue.h"
+
